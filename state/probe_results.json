@@ -1,0 +1,183 @@
+{
+ "probed_at": "2027-01-01T12:19:21+08:00",
+ "results": [
+  {
+   "name": "dpaste.com",
+   "at": "2027-01-01T12:19:21+08:00",
+   "status": 201,
+   "url": "https://dpaste.com/4SAWYJCVS",
+   "likely_ok": true,
+   "snippet": "https://dpaste.com/4SAWYJCVS ",
+   "ms": 454
+  },
+  {
+   "name": "envs.sh",
+   "at": "2027-01-01T12:19:21+08:00",
+   "status": 200,
+   "url": "https://envs.sh/Ua2P3tzc.txt",
+   "likely_ok": true,
+   "snippet": "https://envs.sh/Ua2P3tzc.txt ",
+   "ms": 165
+  },
+  {
+   "name": "paste.rs",
+   "at": "2027-01-01T12:19:22+08:00",
+   "status": 201,
+   "url": "https://paste.rs/BACBo",
+   "likely_ok": true,
+   "snippet": "https://paste.rs/BACBo",
+   "ms": 1722
+  },
+  {
+   "name": "hastebin.dev",
+   "at": "2027-01-01T12:19:24+08:00",
+   "status": 200,
+   "url": "",
+   "likely_ok": false,
+   "snippet": "{\"key\":\"nonalumeyu\"}",
+   "ms": 471
+  },
+  {
+   "name": "paste.gg",
+   "at": "2027-01-01T12:19:25+08:00",
+   "status": 201,
+   "url": "",
+   "likely_ok": false,
+   "snippet": "{\"status\":\"success\",\"result\":{\"id\":\"ec3cca6fd8c9448283a88dbed7bd1bf3\",\"name\":null,\"description\":\"probe\",\"visibility\":\"unlisted\",\"created_at\":\"2027-01-01T04:19:26.083Z\",\"updated_at\"",
+   "ms": 1218
+  },
+  {
+   "name": "ix.io",
+   "at": "2027-01-01T12:19:27+08:00",
+   "status": 200,
+   "url": "",
+   "likely_ok": false,
+   "snippet": "<!doctype html> <html lang=en> <head>     <meta charset=utf-8>     <title>&nbsp;</title> </head> <style>     body {         font-family: monospace; \tmargin: 2em;     } </style> <bo",
+   "ms": 161
+  },
+  {
+   "name": "paste.centos.org",
+   "at": "2027-01-01T12:19:27+08:00",
+   "status": 200,
+   "url": "https://paste.centos.org/favicon.ico",
+   "likely_ok": true,
+   "snippet": "<!DOCTYPE html> <html lang=\"en\"> \t<head> \t\t<meta http-equiv=\"Content-type\" content=\"text/html; charset=utf-8\" /> \t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=",
+   "ms": 455
+  },
+  {
+   "name": "paste.debian.net",
+   "at": "2027-01-01T12:19:28+08:00",
+   "status": 200,
+   "url": "",
+   "likely_ok": false,
+   "snippet": "<!doctype html><meta charset=utf-8><meta content=\"width=device-width,initial-scale=1.0\" name=viewport><title>Faint suggestion of abnormality, of having been put into words. There w",
+   "ms": 548
+  },
+  {
+   "name": "pastebin.pl",
+   "at": "2027-01-01T12:19:29+08:00",
+   "status": 200,
+   "url": "",
+   "likely_ok": false,
+   "snippet": "<!DOCTYPE html> <html lang=\"en\"> <head>     <meta charset=\"UTF-8\">     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">     <title>pastebin.pl | Encrypted Dro",
+   "ms": 825
+  },
+  {
+   "name": "pastes.io",
+   "at": "2027-01-01T12:19:30+08:00",
+   "status": 403,
+   "url": "",
+   "likely_ok": false,
+   "snippet": "{\"message\":\"Cross-origin request forbidden\"}",
+   "ms": 297
+  },
+  {
+   "name": "dpaste.org",
+   "at": "2027-01-01T12:19:31+08:00",
+   "status": 403,
+   "url": "",
+   "likely_ok": false,
+   "snippet": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf-8\">   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">   <title>Security Check</title>   <meta name",
+   "ms": 189
+  },
+  {
+   "name": "0x0.st",
+   "at": "2027-01-01T12:19:31+08:00",
+   "status": 503,
+   "url": "",
+   "likely_ok": false,
+   "snippet": "uploads disabled because it’s been almost nothing but AI botnet spam for the past few months. will be back with a few changes at some point. no ETA.",
+   "ms": 731
+  },
+  {
+   "name": "termbin.com",
+   "at": "2027-01-01T12:19:33+08:00",
+   "status": 200,
+   "url": "https://termbin.com/",
+   "likely_ok": false,
+   "snippet": "<!DOCTYPE html> <html lang=\"en-US\">  <head>   <meta charset=\"utf-8\">   <title>termbin.com - terminal pastebin</title>   <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">   <met",
+   "ms": 550
+  },
+  {
+   "name": "haste.xyz",
+   "at": "2027-01-01T12:19:34+08:00",
+   "status": null,
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "ms": 469
+  },
+  {
+   "name": "paste.myst.rs",
+   "at": "2027-01-01T12:19:34+08:00",
+   "status": 400,
+   "url": "",
+   "likely_ok": false,
+   "snippet": "{\"statusMessage\":\"Missing non-optional body_ parameter 'pasties'.\"}",
+   "ms": 545
+  },
+  {
+   "name": "telegra.ph",
+   "at": "2027-01-01T12:19:35+08:00",
+   "status": 200,
+   "url": "",
+   "likely_ok": false,
+   "snippet": "<!DOCTYPE html> <html>   <head>     <meta charset=\"utf-8\">     <title>Telegraph</title>     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, minimum-scale=1.0,",
+   "ms": 386
+  },
+  {
+   "name": "graph.org",
+   "at": "2027-01-01T12:19:36+08:00",
+   "status": 200,
+   "url": "",
+   "likely_ok": false,
+   "snippet": "<!DOCTYPE html> <html>   <head>     <meta charset=\"utf-8\">     <title>Telegraph</title>     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, minimum-scale=1.0,",
+   "ms": 441
+  },
+  {
+   "name": "rentry.co",
+   "at": "2027-01-01T12:19:37+08:00",
+   "status": 200,
+   "url": "https://rentry.co/",
+   "likely_ok": false,
+   "snippet": "<!DOCTYPE html>  <html>   <head>     <meta charset=\"utf-8\">      <title>Rentry.co - Markdown Paste Service</title> <link rel=\"canonical\" href=\"https://rentry.co/\" />           <met",
+   "ms": 719
+  },
+  {
+   "name": "glanote.com",
+   "at": "2027-01-01T12:19:38+08:00",
+   "status": 200,
+   "url": "",
+   "likely_ok": false,
+   "snippet": "<!doctype html> <html lang=\"zh-CN\" dir=\"ltr\"> <head>   <meta charset=\"utf-8\" />   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />   <title>Glanote — 写一篇</tit",
+   "ms": 621
+  },
+  {
+   "name": "paste.c-net.org",
+   "at": "2027-01-01T12:19:39+08:00",
+   "status": 200,
+   "url": "https://paste.c-net.org/EmptyPaste",
+   "likely_ok": true,
+   "snippet": "https://paste.c-net.org/EmptyPaste ",
+   "ms": 5435
+  }
+ ]
+}
