@@ -72,8 +72,9 @@ def active_api_runs():
         for r in data.get("workflow_runs", []):
             if r.get("status") in ("in_progress", "queued", "waiting", "requested", "pending"):
                 title = r.get("display_title") or r.get("name") or ""
-                if title.startswith("api-"):
-                    active.append({"title": title, "status": r.get("status"), "id": r.get("id"), "html_url": r.get("html_url")})
+                wfname = r.get("name") or ""
+                if title.startswith("api-") or wfname == "API backlinks wave":
+                    active.append({"title": title or wfname, "status": r.get("status"), "id": r.get("id"), "html_url": r.get("html_url")})
         return active
     except Exception as e:
         log("active_api_runs warning: %s" % str(e)[:200])
