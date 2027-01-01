@@ -14,9 +14,9 @@ GitHub Actions 矩阵发布（`publish-wave.yml`，20 分片 × 单分片配额�
 
 - Telegraph、Graph.org、dpaste.com、envs.sh、paste.rs、hastebin.dev、glanote.com、rentry.co
 
-云主机直连发布（`tools/cnet_publisher.py`，Actions 机房 IP 被 403）：
+不可用（已连续探测确认，暂不计入 10,000 目标）：
 
-- paste.c-net.org
+- paste.c-net.org：Actions 机房 IP 403，云主机直连返回 403 Blacklisted / EmptyPaste；脚本保留在 `tools/cnet_publisher.py`，待平台解封后可直接恢复。
 
 持续探测（`probe.yml`，每 3 小时自动跑 + 手动触发）：
 
