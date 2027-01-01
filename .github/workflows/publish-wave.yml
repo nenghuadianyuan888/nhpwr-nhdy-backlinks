@@ -1,0 +1,108 @@
+name: API backlinks wave
+
+on:
+  workflow_dispatch:
+    inputs:
+      platform:
+        description: API platform
+        required: true
+        type: choice
+        options:
+          - telegraph
+          - graphorg
+          - dpaste
+          - envs
+          - pasters
+          - hastebin
+          - glanote
+          - rentry
+      per_shard:
+        description: Posts per shard (20 shards, 10 per site)
+        required: true
+        default: '500'
+      delay:
+        description: Optional delay seconds between posts
+        required: false
+        default: ''
+      per_shard_nh:
+        description: Optional nh posts per shard override
+        required: false
+        default: ''
+      per_shard_dy:
+        description: Optional dy posts per shard override
+        required: false
+        default: ''
+
+run-name: api-${{ inputs.platform }}-${{ inputs.per_shard }}x20
+
+permissions:
+  contents: write
+
+concurrency:
+  group: api-${{ inputs.platform }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        shard: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q requests
+      - name: Publish shard
+        run: |
+          EXTRA=""
+          if [ -n "${{ inputs.delay }}" ]; then EXTRA="$EXTRA --delay ${{ inputs.delay }}"; fi
+          if [ -n "${{ inputs.per_shard_nh }}" ]; then EXTRA="$EXTRA --per-shard-nh ${{ inputs.per_shard_nh }}"; fi
+          if [ -n "${{ inputs.per_shard_dy }}" ]; then EXTRA="$EXTRA --per-shard-dy ${{ inputs.per_shard_dy }}"; fi
+          python tools/api_matrix_worker.py \
+            --platform "${{ inputs.platform }}" \
+            --shard "${{ matrix.shard }}" \
+            --shards 20 \
+            --per-shard "${{ inputs.per_shard }}" $EXTRA
+      - name: Upload shard result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: res-${{ inputs.platform }}-${{ matrix.shard }}
+          path: results/shards/${{ inputs.platform }}_${{ matrix.shard }}.json
+          if-no-files-found: ignore
+          retention-days: 3
+
+  merge:
+    runs-on: ubuntu-latest
+    needs: publish
+    if: always()
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Download shard artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: res-${{ inputs.platform }}-*
+          path: _artifacts
+      - name: Merge into state ledger
+        run: python tools/merge_results.py --platform "${{ inputs.platform }}" --artifacts _artifacts --target 10000
+      - name: Commit state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "state/${{ inputs.platform }}.json"
+          if git diff --cached --quiet; then echo "no state change"; exit 0; fi
+          git commit -m "state: ${{ inputs.platform }} wave [skip ci]"
+          for i in 1 2 3 4 5 6 7 8; do
+            if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+            sleep $((i*3))
+          done
+          echo "push failed" >&2
+          exit 1
