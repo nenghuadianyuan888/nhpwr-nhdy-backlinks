@@ -1,0 +1,232 @@
+{
+ "platform": "graphorg",
+ "target": 10000,
+ "records": [
+  {
+   "platform": "graphorg",
+   "site": "nh",
+   "target": "https://nh.nhpwr.com/news/nh-00001-3ca6ef.html",
+   "url": "https://graph.org/油气管道沿线直流远供设备品牌厂家与交期-01-01-2",
+   "title": "油气管道沿线直流远供设备品牌｜厂家与交期",
+   "kw": "油气管道沿线直流远供设备品牌",
+   "verified": true,
+   "at": "2027-01-01T12:35:21+08:00",
+   "shard": 1
+  },
+  {
+   "platform": "graphorg",
+   "site": "nh",
+   "target": "https://nh.nhpwr.com/news/nh-00010-ae535f.html",
+   "url": "https://graph.org/高铁站房配电高压直流远供电源厂家推荐价格与报价-01-01-2",
+   "title": "高铁站房配电高压直流远供电源厂家推荐｜价格与报价",
+   "kw": "高铁站房配电高压直流远供电源厂家推荐",
+   "verified": true,
+   "at": "2027-01-01T12:35:56+08:00",
+   "shard": 10
+  },
+  {
+   "platform": "graphorg",
+   "site": "dy",
+   "target": "https://dy.nhpwr.com/news/dy-00001-aadc01.html",
+   "url": "https://graph.org/变电站辅助监控远距离供电系统质保采购参考-01-01-2",
+   "title": "变电站辅助监控远距离供电系统质保｜采购参考",
+   "kw": "变电站辅助监控远距离供电系统质保",
+   "verified": true,
+   "at": "2027-01-01T12:35:02+08:00",
+   "shard": 11
+  },
+  {
+   "platform": "graphorg",
+   "site": "dy",
+   "target": "https://dy.nhpwr.com/news/dy-00002-86aa7e.html",
+   "url": "https://graph.org/岛礁边海防监控直流远距离供电设备采购报价与配置-01-01-2",
+   "title": "岛礁边海防监控直流远距离供电设备采购｜报价与配置",
+   "kw": "岛礁边海防监控直流远距离供电设备采购",
+   "verified": true,
+   "at": "2027-01-01T12:34:57+08:00",
+   "shard": 12
+  },
+  {
+   "platform": "graphorg",
+   "site": "dy",
+   "target": "https://dy.nhpwr.com/news/dy-00003-ffbe75.html",
+   "url": "https://graph.org/城市道路照明改造直流远距离供电系统预算厂家与交期-01-01-2",
+   "title": "城市道路照明改造直流远距离供电系统预算｜厂家与交期",
+   "kw": "城市道路照明改造直流远距离供电系统预算",
+   "verified": true,
+   "at": "2027-01-01T12:36:28+08:00",
+   "shard": 13
+  },
+  {
+   "platform": "graphorg",
+   "site": "dy",
+   "target": "https://dy.nhpwr.com/news/dy-00004-00f92e.html",
+   "url": "https://graph.org/高铁站房配电远距离供电方案售后价格与报价-01-01-2",
+   "title": "高铁站房配电远距离供电方案售后｜价格与报价",
+   "kw": "高铁站房配电远距离供电方案售后",
+   "verified": true,
+   "at": "2027-01-01T12:34:47+08:00",
+   "shard": 14
+  },
+  {
+   "platform": "graphorg",
+   "site": "dy",
+   "target": "https://dy.nhpwr.com/news/dy-00005-1fdbce.html",
+   "url": "https://graph.org/油田井场监控远距离直流供电系统质保采购指南-01-01-2",
+   "title": "油田井场监控远距离直流供电系统质保｜采购指南",
+   "kw": "油田井场监控远距离直流供电系统质保",
+   "verified": true,
+   "at": "2027-01-01T12:36:40+08:00",
+   "shard": 15
+  },
+  {
+   "platform": "graphorg",
+   "site": "dy",
+   "target": "https://dy.nhpwr.com/news/dy-00006-523ea2.html",
+   "url": "https://graph.org/特长隧道机电长距离直流供电系统售后价格与报价-01-01-2",
+   "title": "特长隧道机电长距离直流供电系统售后｜价格与报价",
+   "kw": "特长隧道机电长距离直流供电系统售后",
+   "verified": true,
+   "at": "2027-01-01T12:34:44+08:00",
+   "shard": 16
+  },
+  {
+   "platform": "graphorg",
+   "site": "dy",
+   "target": "https://dy.nhpwr.com/news/dy-00007-43e8a7.html",
+   "url": "https://graph.org/自然保护区监控直流远供系统方案哪家好厂家与交期-01-01-2",
+   "title": "自然保护区监控直流远供系统方案哪家好｜厂家与交期",
+   "kw": "自然保护区监控直流远供系统方案哪家好",
+   "verified": true,
+   "at": "2027-01-01T12:35:06+08:00",
+   "shard": 17
+  },
+  {
+   "platform": "graphorg",
+   "site": "dy",
+   "target": "https://dy.nhpwr.com/news/dy-00008-0c1c12.html",
+   "url": "https://graph.org/矿山井下监控远距离供电工程设计哪家好厂家与交期-01-01-2",
+   "title": "矿山井下监控远距离供电工程设计哪家好｜厂家与交期",
+   "kw": "矿山井下监控远距离供电工程设计哪家好",
+   "verified": true,
+   "at": "2027-01-01T12:36:09+08:00",
+   "shard": 18
+  },
+  {
+   "platform": "graphorg",
+   "site": "dy",
+   "target": "https://dy.nhpwr.com/news/dy-00009-626459.html",
+   "url": "https://graph.org/城市道路照明改造直流远供系统工程采购采购指南-01-01-2",
+   "title": "城市道路照明改造直流远供系统工程采购｜采购指南",
+   "kw": "城市道路照明改造直流远供系统工程采购",
+   "verified": true,
+   "at": "2027-01-01T12:34:51+08:00",
+   "shard": 19
+  },
+  {
+   "platform": "graphorg",
+   "site": "nh",
+   "target": "https://nh.nhpwr.com/news/nh-00002-3af28c.html",
+   "url": "https://graph.org/油气储运库区直流远供电源价格报价与配置-01-01-2",
+   "title": "油气储运库区直流远供电源价格｜报价与配置",
+   "kw": "油气储运库区直流远供电源价格",
+   "verified": true,
+   "at": "2027-01-01T12:36:18+08:00",
+   "shard": 2
+  },
+  {
+   "platform": "graphorg",
+   "site": "dy",
+   "target": "https://dy.nhpwr.com/news/dy-00010-93b5f4.html",
+   "url": "https://graph.org/地铁区间通信长距离供电解决方案供应商价格与报价-01-01-2",
+   "title": "地铁区间通信长距离供电解决方案供应商｜价格与报价",
+   "kw": "地铁区间通信长距离供电解决方案供应商",
+   "verified": true,
+   "at": "2027-01-01T12:35:11+08:00",
+   "shard": 20
+  },
+  {
+   "platform": "graphorg",
+   "site": "nh",
+   "target": "https://nh.nhpwr.com/news/nh-00003-2eec18.html",
+   "url": "https://graph.org/公路气象监测站直流远供系统批发价格报价与配置-01-01-2",
+   "title": "公路气象监测站直流远供系统批发价格｜报价与配置",
+   "kw": "公路气象监测站直流远供系统批发价格",
+   "verified": true,
+   "at": "2027-01-01T12:35:18+08:00",
+   "shard": 3
+  },
+  {
+   "platform": "graphorg",
+   "site": "nh",
+   "target": "https://nh.nhpwr.com/news/nh-00004-a86107.html",
+   "url": "https://graph.org/高铁站房配电远距离直流供电设备批发价格报价与配置-01-01-2",
+   "title": "高铁站房配电远距离直流供电设备批发价格｜报价与配置",
+   "kw": "高铁站房配电远距离直流供电设备批发价格",
+   "verified": true,
+   "at": "2027-01-01T12:36:11+08:00",
+   "shard": 4
+  },
+  {
+   "platform": "graphorg",
+   "site": "nh",
+   "target": "https://nh.nhpwr.com/news/nh-00005-4c71ea.html",
+   "url": "https://graph.org/发电厂厂区照明直流远供局端机批发价格采购指南-01-01-2",
+   "title": "发电厂厂区照明直流远供局端机批发价格｜采购指南",
+   "kw": "发电厂厂区照明直流远供局端机批发价格",
+   "verified": true,
+   "at": "2027-01-01T12:35:17+08:00",
+   "shard": 5
+  },
+  {
+   "platform": "graphorg",
+   "site": "nh",
+   "target": "https://nh.nhpwr.com/news/nh-00006-8fb9f2.html",
+   "url": "https://graph.org/通信机房-48V改造直流远供远端机价格采购参考-01-01-2",
+   "title": "通信机房-48V改造直流远供远端机价格｜采购参考",
+   "kw": "通信机房-48V改造直流远供远端机价格",
+   "verified": true,
+   "at": "2027-01-01T12:35:45+08:00",
+   "shard": 6
+  },
+  {
+   "platform": "graphorg",
+   "site": "nh",
+   "target": "https://nh.nhpwr.com/news/nh-00007-807a22.html",
+   "url": "https://graph.org/森林防火监控直流远供电源发生器源头厂家价格与报价-01-01-2",
+   "title": "森林防火监控直流远供电源发生器源头厂家｜价格与报价",
+   "kw": "森林防火监控直流远供电源发生器源头厂家",
+   "verified": true,
+   "at": "2027-01-01T12:34:36+08:00",
+   "shard": 7
+  },
+  {
+   "platform": "graphorg",
+   "site": "nh",
+   "target": "https://nh.nhpwr.com/news/nh-00008-fa0e6c.html",
+   "url": "https://graph.org/跨海大桥监测直流远供隔离转换器定制采购参考-01-01-2",
+   "title": "跨海大桥监测直流远供隔离转换器定制｜采购参考",
+   "kw": "跨海大桥监测直流远供隔离转换器定制",
+   "verified": true,
+   "at": "2027-01-01T12:36:25+08:00",
+   "shard": 8
+  },
+  {
+   "platform": "graphorg",
+   "site": "nh",
+   "target": "https://nh.nhpwr.com/news/nh-00009-a6d45c.html",
+   "url": "https://graph.org/铁路区间通信直流远供电源模块报价单价格与报价-01-01-2",
+   "title": "铁路区间通信直流远供电源模块报价单｜价格与报价",
+   "kw": "铁路区间通信直流远供电源模块报价单",
+   "verified": true,
+   "at": "2027-01-01T12:35:33+08:00",
+   "shard": 9
+  }
+ ],
+ "updated_at": "2027-01-01T12:36:59+08:00",
+ "total": 20,
+ "by_site": {
+  "nh": 10,
+  "dy": 10
+ }
+}
