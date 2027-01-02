@@ -221,12 +221,100 @@
    "verified": true,
    "at": "2027-01-01T12:31:49+08:00",
    "shard": 9
+  },
+  {
+   "platform": "pasters",
+   "site": "nh",
+   "target": "https://nh.nhpwr.com/news/nh-00011-a0e13b.html",
+   "url": "https://paste.rs/IYLUj",
+   "title": "露天矿山设备直流升压远供电源非标定制｜采购参考",
+   "kw": "露天矿山设备直流升压远供电源非标定制",
+   "verified": true,
+   "at": "2027-01-02T12:34:26+08:00",
+   "shard": 1
+  },
+  {
+   "platform": "pasters",
+   "site": "dy",
+   "target": "https://dy.nhpwr.com/news/dy-01521-0a42e5.html",
+   "url": "https://paste.rs/5Ab8O",
+   "title": "5G宏基站拉远远距离供电系统预算｜采购指南",
+   "kw": "5G宏基站拉远远距离供电系统预算",
+   "verified": true,
+   "at": "2027-01-02T12:35:04+08:00",
+   "shard": 14
+  },
+  {
+   "platform": "pasters",
+   "site": "dy",
+   "target": "https://dy.nhpwr.com/news/dy-01524-13b30c.html",
+   "url": "https://paste.rs/F2Tbp",
+   "title": "高速公路ETC门架远距离供电方案选型报价｜价格与报价",
+   "kw": "高速公路ETC门架远距离供电方案选型报价",
+   "verified": true,
+   "at": "2027-01-02T12:35:16+08:00",
+   "shard": 14
+  },
+  {
+   "platform": "pasters",
+   "site": "dy",
+   "target": "https://dy.nhpwr.com/news/dy-01525-0dcdf8.html",
+   "url": "https://paste.rs/FQrRQ",
+   "title": "油气管道沿线远距离直流供电系统品牌｜厂家与交期",
+   "kw": "油气管道沿线远距离直流供电系统品牌",
+   "verified": true,
+   "at": "2027-01-02T12:35:27+08:00",
+   "shard": 14
+  },
+  {
+   "platform": "pasters",
+   "site": "dy",
+   "target": "https://dy.nhpwr.com/news/dy-01526-bde592.html",
+   "url": "https://paste.rs/TLOg3",
+   "title": "园区周界安防长距离直流供电系统非标定制｜采购指南",
+   "kw": "园区周界安防长距离直流供电系统非标定制",
+   "verified": true,
+   "at": "2027-01-02T12:35:32+08:00",
+   "shard": 14
+  },
+  {
+   "platform": "pasters",
+   "site": "dy",
+   "target": "https://dy.nhpwr.com/news/dy-01530-737051.html",
+   "url": "https://paste.rs/qrUI2",
+   "title": "露天矿山设备长距离供电解决方案批发价格｜采购指南",
+   "kw": "露天矿山设备长距离供电解决方案批发价格",
+   "verified": true,
+   "at": "2027-01-02T12:35:51+08:00",
+   "shard": 14
+  },
+  {
+   "platform": "pasters",
+   "site": "nh",
+   "target": "https://nh.nhpwr.com/news/nh-02011-93c1a6.html",
+   "url": "https://paste.rs/9Om3q",
+   "title": "变电站辅助监控直流远供机柜采购｜采购参考",
+   "kw": "变电站辅助监控直流远供机柜采购",
+   "verified": true,
+   "at": "2027-01-02T12:34:27+08:00",
+   "shard": 5
+  },
+  {
+   "platform": "pasters",
+   "site": "nh",
+   "target": "https://nh.nhpwr.com/news/nh-02512-55f6aa.html",
+   "url": "https://paste.rs/Nakqe",
+   "title": "港口码头监控5kW热插拔远供模块品牌｜报价与配置",
+   "kw": "港口码头监控5kW热插拔远供模块品牌",
+   "verified": true,
+   "at": "2027-01-02T12:34:33+08:00",
+   "shard": 6
   }
  ],
- "updated_at": "2027-01-02T12:32:23+08:00",
- "total": 20,
+ "updated_at": "2027-01-02T12:38:47+08:00",
+ "total": 28,
  "by_site": {
-  "nh": 10,
-  "dy": 10
+  "nh": 13,
+  "dy": 15
  }
 }
