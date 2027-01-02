@@ -5,3 +5,4 @@ backend/cnet_state.json
 backend/*.log
 __pycache__/
 *.pyc
+backend/*.pid
