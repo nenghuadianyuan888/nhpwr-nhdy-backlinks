@@ -32,6 +32,14 @@ on:
         description: Optional dy posts per shard override
         required: false
         default: ''
+      site_target:
+        description: Target cumulative posts per site for this platform
+        required: false
+        default: '5000'
+      target_total:
+        description: Target cumulative posts for this platform
+        required: false
+        default: '10000'
 
 run-name: api-${{ inputs.platform }}-${{ inputs.per_shard }}x20
 
@@ -67,7 +75,8 @@ jobs:
             --platform "${{ inputs.platform }}" \
             --shard "${{ matrix.shard }}" \
             --shards 20 \
-            --per-shard "${{ inputs.per_shard }}" $EXTRA
+            --per-shard "${{ inputs.per_shard }}" \
+            --site-target "${{ inputs.site_target }}" $EXTRA
       - name: Upload shard result
         if: always()
         uses: actions/upload-artifact@v4
@@ -91,18 +100,19 @@ jobs:
         with:
           pattern: res-${{ inputs.platform }}-*
           path: _artifacts
-      - name: Merge into state ledger
-        run: python tools/merge_results.py --platform "${{ inputs.platform }}" --artifacts _artifacts --target 10000
-      - name: Commit state
+      - name: Merge and commit state (retry on concurrent updates)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "state/${{ inputs.platform }}.json"
-          if git diff --cached --quiet; then echo "no state change"; exit 0; fi
-          git commit -m "state: ${{ inputs.platform }} wave [skip ci]"
           for i in 1 2 3 4 5 6 7 8; do
-            if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
-            sleep $((i*3))
+            git fetch origin main -q
+            git reset --hard origin/main -q
+            python tools/merge_results.py --platform "${{ inputs.platform }}" --artifacts _artifacts --target "${{ inputs.target_total }}"
+            git add "state/${{ inputs.platform }}.json"
+            if git diff --cached --quiet; then echo "no state change"; exit 0; fi
+            git commit -m "state: ${{ inputs.platform }} wave [skip ci]" -q
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((i*4))
           done
           echo "push failed" >&2
           exit 1
